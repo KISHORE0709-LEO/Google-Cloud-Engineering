@@ -112,6 +112,7 @@ Marketing team can:
 • View inventory data
 • Cannot modify system resources
 ```
+<img width="1779" height="695" alt="image" src="https://github.com/user-attachments/assets/6f064585-b39f-49e3-97a7-27853c64dd33" />
 
 ---
 

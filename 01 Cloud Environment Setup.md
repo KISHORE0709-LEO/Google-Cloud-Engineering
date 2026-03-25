@@ -152,6 +152,8 @@ Assign roles to groups instead of individual users.
 
 Marketing Data Analysts need access to sales data stored in BigQuery.
 
+(BigQuery is a fully managed, serverless enterprise data warehouse from Google Cloud. It helps organizations store, manage, and analyze large datasets. Users can run high-speed queries on datasets using standard SQL. These datasets can range from terabytes to petabytes. In short: It's a tool that lets you search through mountain-sized datasets as easily as you'd search through a single spreadsheet.)
+
 ### Steps
 
 ```

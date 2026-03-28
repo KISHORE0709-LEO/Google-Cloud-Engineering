@@ -226,6 +226,8 @@ and add other projects as monitored projects.
 ```
 
 ---
+<img width="1849" height="889" alt="image" src="https://github.com/user-attachments/assets/85769153-5553-429e-9443-df7f6b0234b3" />
+
 
 # 9. Billing Management
 

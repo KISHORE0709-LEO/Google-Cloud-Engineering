@@ -247,6 +247,7 @@ Sales & Marketing → Ecommerce Application
 Create separate billing accounts
 and link projects to the correct billing account.
 ```
+<img width="1784" height="864" alt="image" src="https://github.com/user-attachments/assets/19b218ae-38d3-46af-bf0a-bb9a815bbe3b" />
 
 ---
 

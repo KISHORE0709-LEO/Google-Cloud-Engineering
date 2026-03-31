@@ -58,8 +58,7 @@ Projects
 Resources
 ```
 
-<img width="1707" height="865" alt="image" src="https://github.com/user-attachments/assets/42451a5c-69eb-407a-8761-77d6fba1095b" />
-
+<img width="1798" height="880" alt="image" src="https://github.com/user-attachments/assets/ce2f28db-116d-4d8f-a59d-db5bf0d85ae1" />
 
 ### Example Structure
 
